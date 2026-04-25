@@ -8,8 +8,11 @@ A PowerShell-based forensic data collection tool designed to extract key Windows
 - Creates SHA256 hashes for integrity verification.
 - Lightweight and suitable for live-response scenarios.
 - Executables Timeline [UserAssist, BAM, DAM, RunKeys, AppPaths]
+- MFT file table
+- AutoRuns
+- SAM Accounts
 
-Timeline/
+- Timeline/
 ├── UserAssist_Timeline.csv
 ├── BAM_Timeline.csv
 ├── DAM_Timeline.csv
